@@ -1,0 +1,191 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* style resets */
+*,
+::before,
+::after {
+  box-sizing: border-box;
+  border-width: 0;
+  border-style: solid;
+  font-family: 'Inter', sans-serif;
+}
+
+::before,
+::after {
+  --tw-content: '';
+}
+
+:root {
+  --radius: 0.5rem;
+  /* Theme colors - light mode */
+  --background: #ffffff;
+  --foreground: #00171f;
+  --card: #ffffff;
+  --card-foreground: #00171f;
+  --popover: #ffffff;
+  --popover-foreground: #00171f;
+  --primary: #003459;
+  --primary-foreground: #ffffff;
+  --secondary: #007ea7;
+  --secondary-foreground: #ffffff;
+  --muted: #eeeeee;
+  --muted-foreground: #003459;
+  --accent: #00a8e8;
+  --accent-foreground: #ffffff;
+  --destructive: #ef4444;
+  --destructive-foreground: #ffffff;
+  --border: #e5e7eb;
+  --input: #e5e7eb;
+  --ring: #00a8e8;
+  --chart-1: #003459;
+  --chart-2: #007ea7;
+  --chart-3: #00a8e8;
+  --chart-4: #eeeeee;
+  --chart-5: #00171f;
+  --sidebar: #003459;
+  --sidebar-foreground: #ffffff;
+  --sidebar-primary: #00a8e8;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #007ea7;
+  --sidebar-accent-foreground: #ffffff;
+  --sidebar-border: #007ea7;
+  --sidebar-ring: #00a8e8;
+}
+
+.dark {
+  /* Theme colors - dark mode */
+  --background: #00171f;
+  --foreground: #ffffff;
+  --card: #003459;
+  --card-foreground: #ffffff;
+  --popover: #003459;
+  --popover-foreground: #ffffff;
+  --primary: #00a8e8;
+  --primary-foreground: #00171f;
+  --secondary: #007ea7;
+  --secondary-foreground: #ffffff;
+  --muted: #003459;
+  --muted-foreground: #eeeeee;
+  --accent: #00a8e8;
+  --accent-foreground: #00171f;
+  --destructive: #dc2626;
+  --destructive-foreground: #ffffff;
+  --border: #007ea7;
+  --input: #007ea7;
+  --ring: #00a8e8;
+  --chart-1: #00a8e8;
+  --chart-2: #007ea7;
+  --chart-3: #003459;
+  --chart-4: #eeeeee;
+  --chart-5: #00171f;
+  --sidebar: #003459;
+  --sidebar-foreground: #ffffff;
+  --sidebar-primary: #00a8e8;
+  --sidebar-primary-foreground: #00171f;
+  --sidebar-accent: #007ea7;
+  --sidebar-accent-foreground: #ffffff;
+  --sidebar-border: #007ea7;
+  --sidebar-ring: #00a8e8;
+}
+
+html {
+  line-height: 1.5;
+  -webkit-text-size-adjust: 100%;
+  -moz-tab-size: 4;
+  tab-size: 4;
+}
+
+body {
+  margin: 0;
+  line-height: inherit;
+  background-color: var(--background);
+  color: var(--foreground);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-size: inherit;
+  font-weight: inherit;
+}
+
+a {
+  color: inherit;
+  text-decoration: inherit;
+}
+
+blockquote,
+dl,
+dd,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+hr,
+figure,
+p,
+pre {
+  margin: 0;
+}
+/* style resets */
+
+.btn {
+  background: none;
+  color: inherit;
+  border: none;
+  padding: 0;
+  font: inherit;
+  cursor: pointer;
+  outline: inherit;
+}
+
+/* ck editor sytling */
+.ck-content > blockquote,
+.ck-content > dl,
+.ck-content > dd,
+.ck-content > h1,
+.ck-content > h2,
+.ck-content > h3,
+.ck-content > h4,
+.ck-content > h5,
+.ck-content > h6,
+.ck-content > hr,
+.ck-content > figure,
+.ck-content > p,
+.ck-content > pre {
+  margin: revert;
+}
+
+.ck-content > ol,
+.ck-content > ul {
+  list-style: revert;
+  margin: revert;
+  padding: revert;
+}
+
+.ck-content > table {
+  border-collapse: revert;
+}
+.ck-content a {
+  font-style: revert;
+  color: revert;
+  text-decoration: revert;
+}
+
+.ck-content > h1,
+.ck-content > h2,
+.ck-content > h3,
+.ck-content > h4,
+.ck-content > h5,
+.ck-content > h6 {
+  font-size: revert;
+  font-weight: revert;
+}
+/* ck editor styling */
